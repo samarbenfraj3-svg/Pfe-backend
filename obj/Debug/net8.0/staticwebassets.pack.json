@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Samar\\Desktop\\Projet PFE\\STB_API\\wwwroot\\uploads\\profiles",
+      "PackagePath": "staticwebassets\\uploads"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.STB_API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.STB_API.props",
+      "PackagePath": "build\\STB_API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.STB_API.props",
+      "PackagePath": "buildMultiTargeting\\STB_API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.STB_API.props",
+      "PackagePath": "buildTransitive\\STB_API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

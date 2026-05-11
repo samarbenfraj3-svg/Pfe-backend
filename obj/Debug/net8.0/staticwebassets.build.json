@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "LP1EFAbDSZYn7+KYIj5YSjIE59IqJL8+s8rYp2Tv4eM=",
+  "Source": "STB_API",
+  "BasePath": "_content/STB_API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "STB_API\\wwwroot",
+      "Source": "STB_API",
+      "ContentRoot": "C:\\Users\\Samar\\Desktop\\Projet PFE\\STB_API\\wwwroot\\",
+      "BasePath": "_content/STB_API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Samar\\Desktop\\Projet PFE\\STB_API\\wwwroot\\uploads\\profiles",
+      "SourceId": "STB_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Samar\\Desktop\\Projet PFE\\STB_API\\wwwroot\\",
+      "BasePath": "_content/STB_API",
+      "RelativePath": "uploads/profiles",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\profiles"
+    }
+  ]
+}
