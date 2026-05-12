@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("STB_API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+feeaefd0442a06f41b3822b80d9cb6b953bc003c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c2b55ec4fcdfc509b65eb7a5f78c609457dba251")]
 [assembly: System.Reflection.AssemblyProductAttribute("STB_API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("STB_API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
